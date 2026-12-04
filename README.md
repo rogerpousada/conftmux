@@ -6,6 +6,22 @@ Configuração personalizada do **tmux** (testada no **tmux 3.4**), com esquema 
 
 ## Instalação e Uso
 
+### Instalação automática via `curl` (recomendada)
+
+Execute o comando abaixo para baixar e instalar automaticamente o `.tmux.conf` na sua pasta pessoal (`~/.tmux.conf`), gerando backup caso já exista um arquivo anterior:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/rogerpousada/conftmux/main/install.sh | bash
+```
+
+Ou baixe diretamente apenas o arquivo `.tmux.conf` via `curl`:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/rogerpousada/conftmux/main/.tmux.conf -o ~/.tmux.conf
+```
+
+### Instalação manual (repositório clonado)
+
 1. Copie (ou crie um link simbólico) do arquivo `.tmux.conf` do repositório para a sua pasta pessoal:
 
    ```bash
