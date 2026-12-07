@@ -108,7 +108,7 @@ As opções de estilo utilizam a sintaxe moderna (`*-style`, compatível com `tm
 | `aggressive-resize` | `on` | Redimensiona janelas com base no cliente que está visualizando aquela janela, e não pelo menor cliente conectado à sessão. |
 | `monitor-activity` / `visual-activity` | `on` | Destaca visualmente na barra quando há atividade em outra janela. |
 | `mouse` | `off` | Mantém o controle por mouse desativado. |
-| `automatic-rename` / `allow-rename` | `off` | Impede que o tmux ou programas em execução renomeiem janelas automaticamente. |
+| `automatic-rename` / `allow-rename` | `on` | Restabelece a renomeação automática das abas/janelas conforme o processo em execução (e sequências de renomeação enviadas por programas). |
 
 ---
 
